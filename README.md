@@ -1,0 +1,1 @@
+# Smate-cu-privacy_policy
